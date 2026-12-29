@@ -1,0 +1,6 @@
+name: sample-service-a
+team: platform-core
+kind: web-service
+size: medium
+admin_groups:
+  - core-devs
